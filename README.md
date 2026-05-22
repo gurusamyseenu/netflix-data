@@ -131,10 +131,6 @@ The notebook generates:
 * Build machine learning models for content prediction
 * Deploy as a web application
 
-## Author
-
-Developed by Lk
-
 ## License
 
 This project is open-source and available for educational purposes.
